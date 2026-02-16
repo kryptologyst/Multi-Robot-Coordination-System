@@ -1,0 +1,36 @@
+"""Requirements and dependencies for multi-robot coordination project."""
+
+# Core dependencies
+numpy>=1.21.0
+matplotlib>=3.5.0
+scipy>=1.7.0
+
+# Configuration and data handling
+PyYAML>=6.0
+dataclasses-json>=0.5.7
+
+# Optional: Advanced robotics libraries
+# pinocchio>=2.6.0  # Kinematics and dynamics
+# casadi>=3.5.0     # Optimization for MPC
+# opencv-python>=4.5.0  # Computer vision
+# open3d>=0.13.0    # 3D point cloud processing
+
+# Optional: Machine learning
+# torch>=1.12.0     # PyTorch for learning-based control
+# stable-baselines3>=1.6.0  # Reinforcement learning
+# imitation>=0.3.0  # Imitation learning
+
+# Optional: Simulation
+# pybullet>=3.2.0   # Physics simulation
+# mujoco>=2.2.0     # MuJoCo physics engine
+
+# Development dependencies
+pytest>=7.0.0
+black>=22.0.0
+ruff>=0.0.200
+mypy>=0.950
+pre-commit>=2.17.0
+
+# Documentation
+sphinx>=4.5.0
+sphinx-rtd-theme>=1.0.0
